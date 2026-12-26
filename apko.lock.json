@@ -158,22 +158,22 @@
       },
       {
         "name": "gh-app-auth",
-        "url": "https://rbrownwsws.github.io/wolfi-gh-app-auth/x86_64/gh-app-auth-0.2.0-r19.apk",
-        "version": "0.2.0-r19",
+        "url": "https://rbrownwsws.github.io/wolfi-gh-app-auth/x86_64/gh-app-auth-0.2.0-r20.apk",
+        "version": "0.2.0-r20",
         "architecture": "x86_64",
         "signature": {
-          "range": "bytes=0-721",
-          "checksum": "sha1-ok4JES74YJ77N60u07ITTXRvZcY="
+          "range": "bytes=0-724",
+          "checksum": "sha1-Mft1Axb0otn4fB9+Hi2V70n0P2s="
         },
         "control": {
-          "range": "bytes=722-5796",
-          "checksum": "sha1-vEPgDk5N7zPRmeVre8xd0cbKY2Q="
+          "range": "bytes=725-5838",
+          "checksum": "sha1-DhCMFSNsx2loj+DKsA1VsA3VAIs="
         },
         "data": {
-          "range": "bytes=5797-3852152",
-          "checksum": "sha256-60EL5Y/cyE3ieQV3IoscCnMMQUOUwSMkV+IfsQNlYEs="
+          "range": "bytes=5839-3856943",
+          "checksum": "sha256-aba56SbfFX7koxchaR08+6vwT6kopUgyKeG1V5eaoyo="
         },
-        "checksum": "Q1vEPgDk5N7zPRmeVre8xd0cbKY2Q="
+        "checksum": "Q1DhCMFSNsx2loj+DKsA1VsA3VAIs="
       },
       {
         "name": "wolfi-baselayout",
@@ -291,22 +291,22 @@
       },
       {
         "name": "gh-app-auth",
-        "url": "https://rbrownwsws.github.io/wolfi-gh-app-auth/aarch64/gh-app-auth-0.2.0-r19.apk",
-        "version": "0.2.0-r19",
+        "url": "https://rbrownwsws.github.io/wolfi-gh-app-auth/aarch64/gh-app-auth-0.2.0-r20.apk",
+        "version": "0.2.0-r20",
         "architecture": "aarch64",
         "signature": {
-          "range": "bytes=0-722",
-          "checksum": "sha1-1/d/6APW5LTB9lYQGkQXYIk2DtU="
+          "range": "bytes=0-724",
+          "checksum": "sha1-BQaFxaILlGiyA1Pss8xTqaqp5Yc="
         },
         "control": {
-          "range": "bytes=723-5792",
-          "checksum": "sha1-WjEt8b4Wn0a6svs3/qPEOwfB5bs="
+          "range": "bytes=725-5829",
+          "checksum": "sha1-JovhCcTwnqgK8Tm4zcXUSGRH+IM="
         },
         "data": {
-          "range": "bytes=5793-3659089",
-          "checksum": "sha256-pXune4CmlGzaQLS1A6IDkgSboI3chndDHUPshQxH08k="
+          "range": "bytes=5830-3646145",
+          "checksum": "sha256-psrrIzgGcQGiXUIQU1kAG/yr5dz6Vfnio3r/pM+Pga4="
         },
-        "checksum": "Q1WjEt8b4Wn0a6svs3/qPEOwfB5bs="
+        "checksum": "Q1JovhCcTwnqgK8Tm4zcXUSGRH+IM="
       }
     ]
   }
